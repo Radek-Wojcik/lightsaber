@@ -11,7 +11,7 @@ Prop lightsaber with a lathe-turned aluminum and brass hilt and a custom ESP32 b
 - **Turned and welded metal hilt** — aluminum for low weight and stiffness, brass for detailing and balance, made on a lathe and by welding; designed to take physical impact.
 - **Custom PCB** — ESP32, SD card slot, I2S audio amplifier (MAX98357A), MPU-6050 motion sensor, step-down converter (LMS3655) and linear regulator (LD1085) on one board.
 - **Sound from an SD card** — the board has an SD socket and an I2S amplifier, so sound sets can be stored on a card.
-- **Final version: two accelerometers, BMS and LED driver** — planned for locating the point of impact along the blade, protected Li-Ion power and a high-power LED driver. [DO POTWIERDZENIA: schemat i PCB w repo to wcześniejsza rewizja z jednym MPU-6050 i bez widocznego BMS; potrzebny schemat finalnej płytki oraz firmware, którego nie ma w plikach.]
+- **Final version: two accelerometers, BMS and LED driver** — two MPU-6050 sensor boards mounted separately in the hilt for locating the point of impact along the blade, a ready-made BMS module for protected Li-Ion power and a high-power LED driver. These modules are connected to the main board and are not drawn on the schematic in this repository, which shows the main board with a single on-board MPU-6050.
 
 ## Hardware
 
