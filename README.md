@@ -2,7 +2,7 @@
 
 Prop lightsaber with a lathe-turned aluminum and brass hilt and a custom ESP32 board for motion sensing, sound and LED control.
 
-![License](https://img.shields.io/badge/license-MIT-blue) ![MCU](https://img.shields.io/badge/MCU-ESP32-informational) ![PCB](https://img.shields.io/badge/PCB-Altium-informational)
+![License](https://img.shields.io/badge/license-All%20rights%20reserved-red) ![MCU](https://img.shields.io/badge/MCU-ESP32-informational) ![PCB](https://img.shields.io/badge/PCB-Altium-informational)
 
 <img src="docs/assets/hilt-render.png" alt="Render of the lightsaber hilt with grip rings and control buttons" width="400">
 
@@ -43,7 +43,7 @@ Designed and made the whole prop: hilt (mechanics and machining) and PCB.
 
 ## License
 
-Distributed under the MIT License. See [LICENSE](LICENSE).
+Copyright (c) 2026 Radosław Wójcik. All rights reserved. No use, copying, modification or distribution without the author's written permission. See [LICENSE](LICENSE).
 
 ## Author
 
